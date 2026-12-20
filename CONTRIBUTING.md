@@ -76,3 +76,7 @@ the same license the projects ship under.
 Code is not the only contribution. Reporting a precise bug, improving a page of
 documentation, or starring a repository all help. If you want to fund the
 work directly, see [GitHub Sponsors](https://github.com/sponsors/asopitech).
+
+## Product release history
+
+Maintainers of release-capable products follow the [organization release-history process](./RELEASE-HISTORY-PROCESS.md), including onboarding before the first release and verifying publication after every release.

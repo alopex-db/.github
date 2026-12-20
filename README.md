@@ -10,6 +10,7 @@ back to these for every repository in the org that does not define its own.
 | [`CONTRIBUTING.md`](./CONTRIBUTING.md) | How to contribute, where each project is tracked, and what a PR needs |
 | [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md) | Contributor Covenant 2.1, with reporting route |
 | [`SECURITY.md`](./SECURITY.md) | Private vulnerability reporting and supported versions |
+| [`RELEASE-HISTORY-PROCESS.md`](./RELEASE-HISTORY-PROCESS.md) | Organization onboarding and release-history publication process |
 | [`SUPPORT.md`](./SUPPORT.md) | Where to ask questions and file bugs |
 
 Brand assets (logo mark, lockups, social cards, palette) live in
